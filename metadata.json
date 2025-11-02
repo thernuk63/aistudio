@@ -1,0 +1,5 @@
+{
+  "name": "AI Story Weaver",
+  "description": "An AI-powered creative writing assistant. Upload an image, and the AI will analyze its mood and scene to ghostwrite an opening paragraph. Then, listen to an expressive AI voice narrate your new story.",
+  "requestFramePermissions": []
+}
